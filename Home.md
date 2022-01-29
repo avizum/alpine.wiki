@@ -11,6 +11,3 @@ To show the help page on Avimetry, use `a.help`,
 [argument] = optional argument
 [argument...] = accepts multiple arguments
 ```
-
-## Modules
-* 
